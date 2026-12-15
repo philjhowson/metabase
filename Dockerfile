@@ -2,7 +2,8 @@
 # STAGE 1: builder
 ###################
 
-FROM node:22-bullseye AS builder
+# bullseye-security mirror 404s; bookworm builds cleanly
+FROM node:22-bookworm AS builder
 
 ARG MB_EDITION=oss
 ARG VERSION
