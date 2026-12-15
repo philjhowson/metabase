@@ -3,7 +3,7 @@
 ###################
 
 # bullseye-security mirror 404s; bookworm builds cleanly
-FROM node:22-bookworm AS builder
+FROM --platform=$BUILDPLATFORM node:22-bookworm AS builder
 
 ARG MB_EDITION=oss
 ARG VERSION
